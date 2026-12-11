@@ -77,9 +77,9 @@ A memória conecta contexto, mas não copia indiscriminadamente dados mantidos p
 - eventos de execução pertencem à camada de rastreabilidade;
 - memória pode guardar contexto e referências sem substituir essas fontes.
 
-## Fronteira com Accio Knowledge
+## Fronteira com a Base de Conhecimento documental
 
-Accio Knowledge é uma capability futura separada da Memory V1.
+A Base de Conhecimento documental é uma capability futura separada da Memory V1.
 
 A distinção é intencional:
 
@@ -91,7 +91,7 @@ Runa Memory
   fatos salvos
   contexto de continuidade
 
-Accio Knowledge
+Base de Conhecimento documental
   documentos
   manuais
   bulas
@@ -101,7 +101,7 @@ Accio Knowledge
   outras fontes documentais autorizadas
 ```
 
-A Runa poderá consumir Accio Knowledge por capability autorizada, sem fundir as duas fontes.
+A Runa poderá consumir a Base de Conhecimento documental por capability autorizada, sem fundir as duas fontes.
 
 Fluxo alvo:
 
@@ -140,7 +140,7 @@ Regras:
 - PostgreSQL + pgvector permanece a estratégia inicial enquanto atender aos requisitos medidos;
 - um banco vetorial separado só deve ser considerado por limite real, não por preferência.
 
-A direção transversal está registrada em `Pedro-Facundo/Accio-Infra/docs/ACCIO_KNOWLEDGE_NOMAD_LEARNINGS_2026-10-01.md`.
+A direção transversal dessa capability é mantida na documentação privada do projeto.
 
 ## Próximas evoluções
 
@@ -150,7 +150,7 @@ A direção transversal está registrada em `Pedro-Facundo/Accio-Infra/docs/ACCI
 4. evoluir a projeção Obsidian conforme relações reais de conhecimento aparecerem;
 5. ampliar capabilities de memória somente com políticas e testes correspondentes;
 6. reutilizar a mesma memória em voz e futuros canais;
-7. integrar Accio Knowledge somente quando existir capability autorizada e avaliada, sem transformar retrieval documental em Memory V1.
+7. integrar a Base de Conhecimento documental somente quando existir capability autorizada e avaliada, sem transformar retrieval documental em Memory V1.
 
 ## Princípio de evolução
 

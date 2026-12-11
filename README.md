@@ -4,6 +4,12 @@ Runa é um projeto de assistente pessoal multimodal criado para unir conversa, m
 
 O projeto nasceu com foco em uso pessoal e operação local ou híbrida. A ideia é que a Runa acompanhe contexto, entenda rotinas, execute ações autorizadas e mantenha continuidade entre interações sem depender de um único modelo de IA ou de um único canal.
 
+> *Runa is a multimodal personal-assistant project built around context, persistent memory, governed automation and practical execution — local-first, and not tied to a single AI model or channel. This public repository is the sanitized presentation layer: the production core, complete workflows and real configuration are kept private. It exists to be read and evaluated (for example, by recruiters and engineers reviewing a portfolio).*
+
+**Feedback é bem-vindo.** Comentários sobre arquitetura, segurança ou direção podem ir em [Issues](../../issues) ou [Discussões](../../discussions). Este repositório é documentação e discussão — o código de produção é mantido separadamente.
+
+---
+
 ## Estado do projeto
 
 A Runa está em desenvolvimento ativo.

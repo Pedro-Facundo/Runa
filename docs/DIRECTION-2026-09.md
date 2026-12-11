@@ -42,4 +42,4 @@ Um dos marcos de experiência será permitir uma interação como:
 
 Para responder corretamente, a Runa precisa combinar percepção visual, identidade, memória, contexto de projeto, raciocínio e resposta natural, sem criar um pipeline paralelo ao Runtime principal.
 
-A implementação privada, os gates operacionais, riscos e detalhes de infraestrutura permanecem no `Runa-Core` e no `Accio-Infra`.
+A implementação privada, os gates operacionais, riscos e detalhes de infraestrutura permanecem no repositório privado de produção e na infraestrutura interna.
