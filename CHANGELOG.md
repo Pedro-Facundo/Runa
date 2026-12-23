@@ -2,6 +2,10 @@
 
 Este arquivo registra mudanças relevantes na documentação pública e marcos de desenvolvimento que podem ser divulgados sem expor detalhes internos.
 
+## 2026-12
+
+- apresentação pública reorganizada em torno da assistente técnica para laboratórios, com fluxo e exemplos inventados em `docs/ASSISTENTE_LABORATORIO.md`.
+
 ## 2026-09
 
 ### Núcleo conversacional e grounding
