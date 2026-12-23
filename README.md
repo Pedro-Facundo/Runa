@@ -11,7 +11,7 @@ A Runa é uma só base (identidade, autorização, memória e rastreabilidade) u
 
 A Runa tira dúvidas técnicas de quem trabalha no laboratório, direto no WhatsApp. Ela consulta manuais de fabricantes, POPs e tabelas de valores críticos, guia passo a passo a passagem de controles de qualidade nos equipamentos, cita a fonte de cada resposta e diz "não encontrei" quando o material não cobre a pergunta.
 
-> *Runa is a WhatsApp assistant with two active fronts built on one base: a personal assistant for everyday users and a technical assistant for clinical laboratories. As a laboratory assistant it it answers from manufacturer manuals, standard operating procedures and critical-value tables, walks users through quality-control runs, cites its sources and says when the material does not cover a question. This public repository is the sanitized presentation layer; production workflows, knowledge base and configuration are private.*
+> *Runa is a WhatsApp assistant with two active fronts built on one base: a personal assistant for everyday users and a technical assistant for clinical laboratories. As a laboratory assistant it answers from manufacturer manuals, standard operating procedures and critical-value tables, walks users through quality-control runs, cites its sources and says when the material does not cover a question. This public repository is the sanitized presentation layer; production workflows, knowledge base and configuration are private.*
 
 ### O que ela faz
 
