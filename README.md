@@ -1,10 +1,19 @@
-# Runa: assistente técnica no WhatsApp para laboratórios
+# Runa: assistente no WhatsApp, com duas frentes
+
+A Runa é uma só base (identidade, autorização, memória e rastreabilidade) usada em duas frentes que seguem ativas:
+
+| Frente | Para quem | O que faz |
+| --- | --- | --- |
+| **Assistente técnica para laboratórios** | equipes de laboratório | dúvidas técnicas com fonte citada e passagem de controles de qualidade |
+| **Assistente pessoal** | usuários comuns | agenda, tarefas, lembretes e automações autorizadas, com memória persistente ([`docs/ASSISTENTE_PESSOAL.md`](docs/ASSISTENTE_PESSOAL.md)) |
+
+## Frente 1: assistente técnica para laboratórios
 
 A Runa tira dúvidas técnicas de quem trabalha no laboratório, direto no WhatsApp. Ela consulta manuais de fabricantes, POPs e tabelas de valores críticos, guia passo a passo a passagem de controles de qualidade nos equipamentos, cita a fonte de cada resposta e diz "não encontrei" quando o material não cobre a pergunta.
 
-> *Runa is a WhatsApp technical assistant for clinical laboratories: it answers from manufacturer manuals, standard operating procedures and critical-value tables, walks users through quality-control runs, cites its sources and says when the material does not cover a question. This public repository is the sanitized presentation layer; production workflows, knowledge base and configuration are private.*
+> *Runa is a WhatsApp assistant with two active fronts built on one base: a personal assistant for everyday users and a technical assistant for clinical laboratories. As a laboratory assistant it answers from manufacturer manuals, standard operating procedures and critical-value tables, walks users through quality-control runs, cites its sources and says when the material does not cover a question. This public repository is the sanitized presentation layer; production workflows, knowledge base and configuration are private.*
 
-## O que ela faz
+### O que ela faz
 
 - **Dúvidas técnicas** respondidas a partir de manuais de fabricantes, POPs e tabelas de valores críticos.
 - **Passagem de controles de qualidade** guiada passo a passo, um passo por vez, conforme o equipamento.
@@ -14,7 +23,7 @@ A Runa tira dúvidas técnicas de quem trabalha no laboratório, direto no Whats
 
 Feita com n8n, APIs e uma base de conhecimento própria.
 
-## Arquitetura conceitual
+### Arquitetura conceitual
 
 ```mermaid
 flowchart TD
@@ -44,7 +53,13 @@ Detalhes do fluxo e exemplos de conversa em [`docs/ASSISTENTE_LABORATORIO.md`](d
 
 ## Base do projeto
 
-A Runa nasceu como assistente pessoal multimodal, e a mesma base de identidade, autorização, memória e rastreabilidade continua documentada aqui:
+## Frente 2: assistente pessoal
+
+Para usuários comuns, a Runa conversa em linguagem natural (inclusive pelo WhatsApp), cuida de agenda, tarefas e lembretes e executa automações autorizadas, com memória persistente e registro rastreável de cada ação. Resumo em [`docs/ASSISTENTE_PESSOAL.md`](docs/ASSISTENTE_PESSOAL.md).
+
+## Base comum
+
+As duas frentes usam a mesma base de identidade, autorização, memória e rastreabilidade, documentada aqui:
 
 - [`docs/VISION.md`](docs/VISION.md): visão de longo prazo;
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): arquitetura da base;
